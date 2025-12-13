@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Columns Example</title>
+  <style>
+    :root{ --max-width:1000px; --gap:20px; }
+    body{font-family:system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:#f6f7fb; color:#222}
+    .container{max-width:var(--max-width); margin:24px auto; padding:0 16px}
+    header, footer{background:#fff; border-radius:8px; padding:16px; box-shadow:0 2px 6px rgba(0,0,0,.05)}
+    .columns{display:grid; grid-template-columns: 2fr 1fr; gap:var(--gap); margin-top:16px}
+    .card{background:#fff; border-radius:8px; padding:16px; box-shadow:0 2px 6px rgba(0,0,0,.06)}
+    .sidebar{background:linear-gradient(180deg,#fafafa,#f3f4f8);}
+    @media (max-width:800px){ .columns{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Two Column Layout</h1>
+      <p>Example of a responsive column layout using CSS Grid.</p>
+    </header>
+
+    <div class="columns">
+      <main class="card">
+        <h2>Main Content</h2>
+        <p>This is the main column. Add paragraphs, images, or components here. On narrower screens the columns collapse into one stacked layout.</p>
+        <p>Feel free to replace this content with your own.</p>
+      </main>
+
+      <aside class="card sidebar">
+        <h3>Sidebar</h3>
+        <p>Use this area for navigation, links, or extra notes.</p>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© Example — Columns Demo</p>
+    </footer>
+  </div>
+</body>
+</html>
